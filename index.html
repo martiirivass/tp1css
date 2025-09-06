@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Introducción -->
+    <p>CSS es un lenguaje que sirve para dar estilo a las páginas web</p>
+
+    <!-- Selectores -->
+    <p id="parrafo-id"> Párrafo que usa un ID para ser estilizado.</p>
+    <p class="parrafo-clase">Este párrafo usa una clase para ser estilizado.</p>
+    <p>Este párrafo se estiliza usando solo el tag (elemento p).</p>
+
+    <!-- Modificación de Texto -->
+    <h1 class="titulo">TÍTULO CON SOMBRA</h1>
+    <p class="texto-espaciado">Este párrafo tiene line-height amplio y letter-spacing grande para mostrar los efectos visuales de espacio entre líneas y letras.</p>
+    <blockquote class="cita">"Esta es una cita en cursiva con otra fuente distinta."</blockquote>
+
+    <!-- Modelo de Caja: Tarjeta -->
+    <div class="tarjeta">
+        <div class="cuadro-color"></div>
+        <h2>Título de la Tarjeta</h2>
+        <p>Este es un ejemplo de tarjeta usando box-model: borde, padding, margin, fondo, esquinas redondeadas y sombra.</p>
+    </div>
+
+    <!-- Display y Visibility: Galería de Tarjetas -->
+    <h2>Galería de Tarjetas</h2>
+
+    <p>Estas tarjetas se muestran con diferentes display:</p>
+    <div class="galeria-block">
+        <div class="tarjeta">Tarjeta 1</div>
+        <div class="tarjeta">Tarjeta 2</div>
+        <div class="tarjeta">Tarjeta 3</div>
+    </div>
+
+    <div class="galeria-inline">
+        <div class="tarjeta">Tarjeta 1</div>
+        <div class="tarjeta">Tarjeta 2</div>
+        <div class="tarjeta">Tarjeta 3</div>
+    </div>
+
+    <div class="galeria-inline-block">
+        <div class="tarjeta">Tarjeta 1</div>
+        <div class="tarjeta">Tarjeta 2</div>
+        <div class="tarjeta">Tarjeta 3</div>
+    </div>
+
+    <!-- Botones para display y visibility -->
+    <button id="boton-none">Botón con display:none</button>
+    <button id="boton-hidden">Botón con visibility:hidden</button>
+
+    <p>La diferencia: <br>
+       <strong>display:none</strong> hace que el elemento **desaparezca y no ocupe espacio**, <br>
+       <strong>visibility:hidden</strong> hace que sea invisible pero **sigue ocupando espacio** en la página.
+    </p>
+
+    <!-- Variables CSS -->
+    <div class="tarjeta-variables">
+        <h2>Tarjeta con Variables CSS</h2>
+        <p>Esta tarjeta usa variables definidas en :root para colores de fondo, texto y borde.</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* Variables CSS */
+:root {
+    --color-fondo: #f0f8ff;
+    --color-texto: #333333;
+    --color-acento: #4CAF50;
+}
+
+/* Selectores en CSS */
+#parrafo-id { color: red; font-weight: bold; }
+.parrafo-clase { color: blue; font-style: italic; }
+p { font-family: Arial, sans-serif; }
+
+/* Modificación de Texto */
+.titulo { text-transform: uppercase; text-shadow: 2px 2px 5px gray; }
+.texto-espaciado { line-height: 2; letter-spacing: 3px; }
+.cita { font-style: italic; font-family: "Georgia", serif; }
+
+/* Modelo de Caja: Tarjeta */
+.tarjeta {
+    width: 200px;
+    border: 2px solid #333;
+    padding: 15px;
+    margin: 10px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.3);
+    box-sizing: border-box;
+}
+.cuadro-color { width: 100px; height: 100px; background-color: #4CAF50; margin-bottom: 10px; }
+
+/* Display y Visibility */
+.galeria-block .tarjeta { display: block; }
+.galeria-inline .tarjeta { display: inline; }        
+.galeria-inline-block .tarjeta { display: inline-block; }
+
+/* Botones para mostrar display y visibility */
+#boton-none { display: none; }
+#boton-hidden { visibility: hidden; }
+
+/* Tarjeta con variables CSS */
+.tarjeta-variables {
+    width: 250px;
+    padding: 20px;
+    margin: 20px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border: 2px solid var(--color-acento);
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.3);
+    box-sizing: border-box;
+}
